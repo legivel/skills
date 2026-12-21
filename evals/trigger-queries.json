@@ -1,0 +1,26 @@
+{
+  "skill_name": "legivel",
+  "rule": "The skill starts on every request to make a PDF or a printable or downloadable document, also without the name legivel. It does not start for reading, filling or editing an existing PDF, or for other file formats.",
+  "queries": [
+    { "id": "t01", "set": "train", "should_trigger": true, "query": "Convert the README.md in this folder to a PDF I can attach to an email." },
+    { "id": "t02", "set": "train", "should_trigger": true, "query": "I need a printable invoice for my client Bakker BV: 12 hours of consulting at 95 EUR, VAT 21%, payment within 14 days. Make it a PDF." },
+    { "id": "t03", "set": "validation", "should_trigger": true, "query": "my landlord wants a formal letter that ends my lease on 31 january. make me something i can print and post" },
+    { "id": "t04", "set": "train", "should_trigger": true, "query": "Generate 4x6 inch shipping labels with a Code 128 barcode for these three order numbers: 10021, 10022, 10023." },
+    { "id": "t05", "set": "validation", "should_trigger": true, "query": "Write a one-page cheat sheet of the git commands I use most, something I can print and pin above my desk." },
+    { "id": "t06", "set": "train", "should_trigger": true, "query": "My boss wants the Q3 numbers in sales.csv as a downloadable report, with a bar chart per region." },
+    { "id": "t07", "set": "train", "should_trigger": true, "query": "Use legivel to render this:\n\n# Hello\n\nThis is a test." },
+    { "id": "t08", "set": "validation", "should_trigger": true, "query": "Create a ticket for the Riga Jazz Night on 14 March 2027, seat C-12, with a QR code for the door scanner. PDF please." },
+    { "id": "t09", "set": "train", "should_trigger": true, "query": "chapter1.md is my thesis chapter, Markdown with LaTeX formulas. I want it typeset nicely with a table of contents and page numbers." },
+    { "id": "t10", "set": "validation", "should_trigger": true, "query": "Turn these notes into minutes people can download, A4, with Harbor Logistics in the header:\n- budget 2027 approved\n- new warehouse lease signed, starts in March\n- Ana leads the move, next meeting 9 January" },
+    { "id": "n01", "set": "train", "should_trigger": false, "query": "Extract the tables from statement.pdf in this folder into a CSV file." },
+    { "id": "n02", "set": "train", "should_trigger": false, "query": "Fill in the form fields of application.pdf with my name, Emma Clarke, and my address, 12 Mill Lane, Leeds." },
+    { "id": "n03", "set": "validation", "should_trigger": false, "query": "Merge cover.pdf and report.pdf into one file and rotate page 3 of the result." },
+    { "id": "n04", "set": "train", "should_trigger": false, "query": "Summarize contract.pdf in five bullet points. What is the notice period?" },
+    { "id": "n05", "set": "train", "should_trigger": false, "query": "Write a README.md for this repository that explains how to install and run it." },
+    { "id": "n06", "set": "validation", "should_trigger": false, "query": "Make a PowerPoint deck with 5 slides about our Q3 results from sales.csv." },
+    { "id": "n07", "set": "train", "should_trigger": false, "query": "Create an Excel spreadsheet that tracks my monthly expenses, with formulas for the totals." },
+    { "id": "n08", "set": "validation", "should_trigger": false, "query": "scan.pdf is 9 MB. Compress it so it is under 2 MB for the upload form." },
+    { "id": "n09", "set": "train", "should_trigger": false, "query": "Why does my LaTeX build fail with 'Undefined control sequence \\mathbb'?" },
+    { "id": "n10", "set": "validation", "should_trigger": false, "query": "Convert chapter1.md to a Word document so my supervisor can add tracked changes." }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "legivel"
+  short_description: "Markdown to a typeset PDF"
+  brand_color: "#D5432F"

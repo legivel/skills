@@ -1,0 +1,15 @@
+{
+  "name": "legivel",
+  "description": "The legivel skill: Markdown to a typeset PDF for AI agents.",
+  "owner": {
+    "name": "legivel",
+    "url": "https://legivel.com?ref=skill"
+  },
+  "plugins": [
+    {
+      "name": "legivel",
+      "source": "./",
+      "description": "Writes a Markdown document and turns it into a typeset PDF with legivel: diagrams and charts, math, barcodes and QR codes, page setup, and accessible and archival PDFs."
+    }
+  ]
+}

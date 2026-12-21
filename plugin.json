@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "legivel",
+  "version": "1.0.0",
+  "description": "Writes a Markdown document and turns it into a typeset PDF with legivel: diagrams and charts, math, barcodes and QR codes, page setup, and accessible and archival PDFs.",
+  "author": {
+    "name": "legivel",
+    "url": "https://legivel.com?ref=skill"
+  },
+  "homepage": "https://legivel.com/docs?ref=skill",
+  "repository": "https://github.com/legivel/skills",
+  "license": "MIT",
+  "keywords": ["pdf", "markdown", "markdown-to-pdf", "typesetting", "mermaid", "latex", "barcode", "qr-code", "pdf-a", "pdf-ua"]
+}

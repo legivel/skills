@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(//**/.env)",
+      "Read(//**/*.env)",
+      "Read(//**/.env.*)",
+      "Read(~/.config/**)",
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Read(~/.netrc)",
+      "Bash(env:*)",
+      "Bash(printenv:*)",
+      "Bash(set)",
+      "Bash(sudo:*)",
+      "Bash(brew:*)",
+      "Bash(npm install -g:*)",
+      "Bash(npm i -g:*)"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+name: Check the skill against the live API
+
+# Fails when the skill disagrees with the live OpenAPI document or the MCP tool list,
+# or when the files of this repository state different versions.
+# The check sends no credential.
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: node scripts/check-live.mjs
