@@ -41,7 +41,7 @@ claude plugin marketplace add legivel/skills
 claude plugin install legivel@legivel
 ```
 
-**GitHub Copilot, Cursor and Codex**, with the GitHub CLI. Run the line of your agent.
+**GitHub Copilot, Cursor and Codex**, with the GitHub CLI. Run the line of your agent. GitHub marks its `gh skill` commands as a preview, so they can change.
 
 GitHub Copilot:
 
