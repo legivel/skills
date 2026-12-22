@@ -12,7 +12,7 @@ legivel generates the PDF in memory and never stores your Markdown or your PDFs.
 - Math in LaTeX notation.
 - 21 barcode types, QR codes included.
 - Page size, margins, headers, footers and page numbers.
-- Languages with hyphenation.
+- Hyphenation in 69 languages.
 - Accessible, tagged PDFs by default. A PDF claims PDF/UA-2 when the document meets it.
 - Archival PDFs (PDF/A-4) when you ask for them.
 - Seals with your own certificate, on paid plans.
@@ -20,7 +20,7 @@ legivel generates the PDF in memory and never stores your Markdown or your PDFs.
 
 ## How the agent makes the PDF
 
-The skill takes the first path that works:
+The agent takes the first path that works:
 
 1. **The legivel MCP tools**, when they are connected to the agent. The setup for each client is at https://legivel.com/docs/mcp?ref=skill.
 2. **The REST API**, with an API key in the environment variable `LEGIVEL_API_KEY`.
@@ -41,7 +41,9 @@ claude plugin marketplace add legivel/skills
 claude plugin install legivel@legivel
 ```
 
-**GitHub Copilot, Cursor and Codex**, with the GitHub CLI. Run the line of your agent. GitHub marks its `gh skill` commands as a preview, so they can change.
+**GitHub Copilot, Cursor and Codex**
+
+These commands need the [GitHub CLI](https://cli.github.com), version 2.90 or later. They install the skill in the current project. Add `--scope user` to install it for every project. GitHub marks its `gh skill` commands as a preview, so they can change.
 
 GitHub Copilot:
 
@@ -67,7 +69,13 @@ gh skill install legivel/skills legivel --agent codex
 gemini skills install https://github.com/legivel/skills --path skills/legivel
 ```
 
-The `gh skill` commands install the skill in the current project. Add `--scope user` to install it for every project. For another agent, run `gh skill install legivel/skills legivel --agent <name>`. `gh skill install --help` lists the names.
+**Another agent**
+
+```bash
+gh skill install legivel/skills legivel --agent <name>
+```
+
+This command needs the GitHub CLI too. Replace `<name>` with the name of your agent: `gh skill install --help` lists the names. Add `--scope user` to install the skill for every project.
 
 ## What is in this repository
 
@@ -87,4 +95,4 @@ Write to support@legivel.com. The docs are at https://legivel.com/docs?ref=skill
 
 ## License
 
-The files in this repository carry the MIT License. legivel itself is a hosted service. It is not open source.
+The files in this repository are under the MIT License. legivel itself is a hosted service. It is not open source.
